@@ -1,0 +1,50 @@
+{
+    "Random_Forest": {
+        "Accuracy": 91.06,
+        "Precision": 0.9018,
+        "Recall": 0.917,
+        "F1_Score": 0.9093,
+        "ROC_AUC": 0.9754,
+        "Train_Time_Sec": 4.73
+    },
+    "Decision_Tree": {
+        "Accuracy": 79.32,
+        "Precision": 0.7808,
+        "Recall": 0.8025,
+        "F1_Score": 0.7915,
+        "ROC_AUC": 0.8801,
+        "Train_Time_Sec": 1.36
+    },
+    "SVM": {
+        "Accuracy": 67.98,
+        "Precision": 0.6699,
+        "Recall": 0.6807,
+        "F1_Score": 0.6753,
+        "ROC_AUC": 0.7453,
+        "Train_Time_Sec": 0.95
+    },
+    "Neural_Network_MLP": {
+        "Accuracy": 98.71,
+        "Precision": 0.9836,
+        "Recall": 0.9901,
+        "F1_Score": 0.9869,
+        "ROC_AUC": 0.9992,
+        "Train_Time_Sec": 63.61
+    },
+    "XGBoost": {
+        "Accuracy": 93.34,
+        "Precision": 0.937,
+        "Recall": 0.926,
+        "F1_Score": 0.9315,
+        "ROC_AUC": 0.9849,
+        "Train_Time_Sec": 2.78
+    },
+    "PyTorch_Neural_Network": {
+        "Accuracy": 97.93,
+        "Precision": 0.9803,
+        "Recall": 0.9773,
+        "F1_Score": 0.9788,
+        "ROC_AUC": 0.9986,
+        "Train_Time_Sec": 131.14
+    }
+}
